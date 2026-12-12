@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-webui-file-sync",
+  "title": "UnlimitedBD WebUI File Sync",
+  "summary": "Compare portable Open WebUI export directory snapshots with three-way digest reconciliation to identify safe one-way additions, edits and conflicts.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Baseline, local and backup maps of relative portable file paths to SHA-256 digests.",
+    "outputs": "Explicit copy/review/conflict actions; optional read-only inventory of one export directory.",
+    "limitations": "No automatic deletion, overwrite, live database access or remote sync. Inventory is read-only and must target an authorized export directory. All decisions are advisory; reconcile conflicts manually."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "open-webui",
+    "file-sync",
+    "backup",
+    "reconciliation",
+    "sha256",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#OpenWebui",
+    "#FileSync",
+    "#Backup",
+    "#Reconciliation",
+    "#Sha256",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Compare portable Open WebUI export directory snapshots with three-way digest reconciliation to identify safe one-way additions, edits and conflicts. Inputs: Baseline, local and backup maps of relative portable file paths to SHA-256 digests. Outputs: Explicit copy/review/conflict actions; optional read-only inventory of one export directory. Limits: No automatic deletion, overwrite, live database access or remote sync. Inventory is read-only and must target an authorized export directory. All decisions are advisory; reconcile conflicts manually.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

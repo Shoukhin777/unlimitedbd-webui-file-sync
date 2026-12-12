@@ -1,0 +1,18 @@
+# UnlimitedBD WebUI File Sync
+
+> Compare portable Open WebUI export directory snapshots with three-way digest reconciliation to identify safe one-way additions, edits and conflicts.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Baseline, local and backup maps of relative portable file paths to SHA-256 digests.
+
+Outputs: Explicit copy/review/conflict actions; optional read-only inventory of one export directory.
+
+Limits: No automatic deletion, overwrite, live database access or remote sync. Inventory is read-only and must target an authorized export directory. All decisions are advisory; reconcile conflicts manually.
